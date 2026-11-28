@@ -1,0 +1,16 @@
+{"keep_voice": true,
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["name",1,"open"], ["Yaris",1,"point_L"],
+ ["Corolla",1,"point_R"], ["Camry",1,"present_L"], ["comfortable",1,"open"], ["C-HR,",1,"raise_R"],
+ ["Cross,",1,"point_L"], ["crossovers.",1,"open"], ["RAV4",1,"present_R"], ["Highlander",1,"point_L"],
+ ["space,",1,"open"], ["Land",1,"raise_R"], ["legendary",1,"present_L"], ["toughest",1,"raise_L"],
+ ["Hilux,",1,"point_R"], ["pickup",1,"present_R"], ["4Runner,",1,"point_L"], ["rugged",1,"open"],
+ ["interesting",1,"shrug"], ["GR,",1,"raise_R"], ["Gazoo",1,"present_L"], ["division,",1,"open"],
+ ["Yaris,",1,"point_L"], ["Corolla",3,"point_R"], ["hot",1,"raise_L"], ["86",1,"present_R"],
+ ["rear-wheel",1,"open"], ["Supra",1,"raise_R"], ["hybrid",1,"present_L"], ["electric",1,"open"],
+ ["bZ",1,"point_R"], ["fully",1,"raise_L"], ["RAV4",2,"present_R"], ["powertrain,",1,"open"],
+ ["Corolla",4,"point_L"], ["performance.",1,"raise_R"], ["learn",1,"present_R"], ["follow",1,"point_R",3.0]
+],
+"brows": [["one",1],["C-HR,",1],["legendary",1],["interesting",1],["GR,",1],["Supra",1],["bZ",1],["follow",1]],
+"nods": [["is.",1],["sedan.",1],["crossovers.",1],["SUV.",1],["terrain.",1],["hatchbacks.",1],["car.",1],["family.",1],["performance.",1]]
+}
