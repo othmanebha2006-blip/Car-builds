@@ -1,0 +1,16 @@
+{"keep_voice": true,
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["name",1,"open"], ["Polo",1,"point_L"],
+ ["Golf",1,"point_R"], ["Passat",1,"present_L"], ["comfortable",1,"open"], ["T",1,"raise_R"],
+ ["SUV.",1,"present_R"], ["T-Cross",1,"point_L"], ["T-Roc",1,"point_R"], ["Tiguan",1,"present_L"],
+ ["Tayron",1,"present_R"], ["Touareg",1,"raise_L"], ["letters",1,"open"], ["GTI",1,"raise_R"],
+ ["GTD",1,"point_L"], ["GTE",1,"point_R"], ["R",1,"raise_L"], ["Golf",2,"present_R"],
+ ["R-Line",1,"shrug"], ["not",1,"open"], ["ID,",1,"raise_R"], ["electric",1,"present_L"],
+ ["ID.3,",1,"point_L"], ["ID.4,",1,"present_R"], ["ID.7.",1,"point_R"], ["engine",1,"open"],
+ ["TSI",1,"point_L"], ["TDI",1,"point_R"], ["DSG",1,"raise_R"], ["dual-clutch",1,"present_L"],
+ ["Golf",3,"point_L"], ["GTI",2,"raise_L"], ["2.0",1,"present_R"], ["DSG",2,"raise_R"],
+ ["sporty",4,"open"], ["learn",1,"present_R"], ["follow",1,"point_R",3.0]
+],
+"brows": [["one",1],["T",1],["Touareg",1],["R",1],["R-Line",1],["ID,",1],["DSG",1],["follow",1]],
+"nods": [["is.",1],["hatchback.",1],["SUV.",1],["bigger.",1],["range.",1],["version.",1],["diesel.",1],["hybrid.",1],["model.",2],["too.",1],["automatic.",1]]
+}
