@@ -1,0 +1,17 @@
+{"keep_voice": true,
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Carrera",1,"point_L"], ["named",1,"present_R"],
+ ["Panamericana,",1,"open"], ["Mexico.",1,"point_R"], ["S",1,"raise_R"], ["4",1,"raise_L"],
+ ["four-wheel",1,"open"], ["4S",1,"present_L"], ["both.",1,"open"], ["T",1,"point_R"],
+ ["weight,",1,"present_R"], ["driving.",1,"open"], ["GTS",1,"raise_R"], ["2024,",1,"point_L"],
+ ["hybrid",1,"present_L"], ["Cabriolet",1,"point_R"], ["Targa",1,"point_L"], ["roll",1,"raise_R"],
+ ["Targa",2,"present_R"], ["Sicily.",1,"point_L"], ["weird",1,"shrug"], ["Turbo.",1,"raise_L"],
+ ["turbos,",1,"open"], ["isn't",1,"shrug"], ["fastest",1,"raise_R"], ["Turbo",3,"present_L"],
+ ["GT3,",1,"point_R"], ["track",1,"present_R"], ["No",1,"shrug"], ["9,000.",1,"raise_R"],
+ ["GT3",2,"point_L"], ["Rennsport,",1,"present_L"], ["giant",1,"open"], ["without",1,"shrug"],
+ ["Touring.",2,"point_R"], ["Dakar",1,"raise_L"], ["desert",1,"open"], ["Targa",3,"present_R"],
+ ["GTS",2,"raise_R"], ["open",2,"open"], ["power",2,"point_R",3.0]
+],
+"brows": [["one",1],["deadly",1],["GTS",1],["weird",1],["isn't",1],["9,000.",1],["giant",1],["Dakar",1]],
+"nods": [["911.",2],["Mexico.",1],["power.",1],["drive.",1],["both.",1],["driving.",1],["top.",1],["Sicily.",1],["anymore.",1],["faster.",1],["wing.",1],["tires.",1]]
+}
