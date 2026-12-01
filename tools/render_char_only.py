@@ -21,7 +21,9 @@ sys.path.insert(0, f"{ROOT}/tools")
 import stick_rig
 from stick_rig import StickRig, POSES
 stick_rig.MOUTH_SCALE = 1.0
-RIG = StickRig(f"{ROOT}/projects/rs5/cut/character.png")
+SPEC = json.load(open(f"{P}/gestures.json"))
+RIG = StickRig(f"{ROOT}/projects/rs5/cut/character.png",
+               shirt=tuple(SPEC["shirt"]) if SPEC.get("shirt") else None)   # e.g. "shirt": [34, 34, 34] = black-shirt Mecmation
 
 # ---------------------------------------------------------------- words (onset snapped to audible voice)
 WORDS = json.load(open(f"{BUILD}/words.json"))
@@ -84,10 +86,12 @@ for _fi in range(NF):
 def ease_io(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
 def _back(x, s=1.25): x = min(max(x, 0.0), 1.0); x -= 1; return x * x * ((s + 1) * x + s) + 1
 DEFAULT, MOVE, HOLD = "tight", 0.35, 1.2
-SPEC = json.load(open(f"{P}/gestures.json"))
 GEST = sorted([(at(g[0], g[1]) - 0.12, g[2], g[3] if len(g) > 3 else HOLD) for g in SPEC["gestures"]])
 BROWS = [at(w, n) for w, n in SPEC.get("brows", [])]
 NODS = [at(w, n) for w, n in SPEC.get("nods", [])]
+POSES = {k: dict(v) for k, v in POSES.items()}
+if SPEC.get("shirt"):      # black shirt: a forearm across the stomach would vanish (black on black) -> keep that arm down
+    POSES["present_L"]["R"] = (-6, 4); POSES["present_R"]["L"] = (-6, 4)
 def _pv(name): p = POSES[name]; return np.array([*p["L"], *p["R"]], float)
 
 def arm_pose(t):

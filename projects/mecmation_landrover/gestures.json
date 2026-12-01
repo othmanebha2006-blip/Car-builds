@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["isn't",1,"shrug"], ["three.",1,"raise_R"],
+ ["Range",1,"point_L"], ["Defender",1,"present_R"], ["Discovery",1,"point_R"], ["flagship.",1,"raise_L"],
+ ["Sport",1,"present_L"], ["Velar",1,"point_L"], ["Evoque",1,"point_R"], ["secret",1,"raise_R"],
+ ["prototypes",1,"open"], ["1969.",1,"raise_L"], ["Latin",1,"present_L"], ["Defender",2,"present_R"],
+ ["90,",1,"point_L"], ["110",1,"present_L"], ["130.",1,"point_R"], ["wheelbase",1,"open"],
+ ["nothing.",1,"shrug"], ["90",2,"raise_L"], ["110",2,"present_R"], ["130",2,"raise_R"],
+ ["eight",1,"open"], ["Discovery",2,"point_L"], ["Discovery",3,"point_R"], ["badge",1,"present_L"],
+ ["P",1,"point_L"], ["D",1,"point_R"], ["E",1,"raise_R"], ["number",1,"open"],
+ ["SE,",1,"present_L"], ["Autobiography",1,"raise_L"], ["SV",1,"raise_R"], ["Freelander",1,"point_R"],
+ ["electric",1,"open"], ["Chery.",1,"present_L"], ["Sport",3,"point_L"], ["P550",1,"raise_R"],
+ ["550",1,"raise_L"], ["loaded",1,"open"], ["learn",1,"present_R"], ["follow",1,"point_R",3.0]
+],
+"brows": [["isn't",1],["three.",1],["secret",1],["nothing.",1],["SV",1],["Freelander",1],["P550",1],["follow",1]],
+"nods": [["families.",1],["flagship.",1],["sportier.",1],["one.",2],["veil.",1],["inches.",1],["doors.",1],["seats.",1],["car.",1],["power.",1],["luxury.",1],["division.",1],["Chery.",1]]
+}

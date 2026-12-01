@@ -46,7 +46,8 @@ class StickRig:
        legs (extended up under the shirt) < torso (shirt + its own outline) < arms (strokes + original hands) < head.
        Torso, arms and head form one rigid upper body that leans about the hips; the head only adds a small tilt/nod
        about the chin on top of that, so neck and shoulders never separate."""
-    def __init__(self, path, cfg=CFG):
+    def __init__(self, path, cfg=CFG, shirt=None):
+        """shirt: optional RGB colour that replaces the red shirt (e.g. (34, 34, 34) for the black-shirt version)"""
         self.c = cfg
         src = Image.open(path).convert("RGBA")
         self.w, self.h = src.size
@@ -113,6 +114,14 @@ class StickRig:
             if y0 > self.torso_bottom + 30: continue            # only columns that touch the shirt
             lo = max(0, y0 - cfg["leg_overlap"])
             legs[lo:y0, x] = legs[y0 + 2, x]
+        if shirt is not None:                                   # recolour only the shirt (torso layer), keep outline/badge
+            for L in (torso, legs):
+                q = L[..., :3].astype(float); r, g, b = q[..., 0], q[..., 1], q[..., 2]
+                red = (r > 40) & (r - np.maximum(g, b) > 30) & (L[..., 3] > 0)        # incl. dark anti-aliased edge pixels
+                a = np.clip((r - np.maximum(g, b)) / 205.0, 0, 1)[..., None]          # red share (anti-aliased edges)
+                rest = np.clip(q - a * np.array([239, 35, 33]), 0, 255)               # what the edge pixel mixed with
+                newc = a * np.array(shirt, float) + rest
+                L[..., :3] = np.where(red[..., None], newc, q).astype(np.uint8)
         self.legs = Image.fromarray(legs)
         self.body = Image.fromarray(torso)
         self.hip_pivot = (PAD + self.w / 2, self.torso_bottom - 10)
