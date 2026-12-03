@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["F-Series",1,"point_L"], ["pickup",1,"open"],
+ ["bigger",1,"raise_R"], ["carry",1,"present_L"], ["tow.",1,"open"], ["everyday",1,"point_R"],
+ ["half-ton",1,"present_R"], ["1975.",1,"raise_L"], ["Super",1,"raise_R"], ["heavy",1,"hips"],
+ ["Ranger",1,"point_L"], ["Maverick.",1,"present_R"], ["trims",1,"open"], ["XL",1,"raise_L"],
+ ["STX",1,"point_R"], ["XLT",1,"present_L"], ["Lariat",1,"raise_R"], ["King",1,"point_L"],
+ ["Texas,",1,"present_R"], ["biggest",1,"open"], ["Western-style",1,"raise_L"], ["Platinum",1,"point_R"],
+ ["Tremor",1,"present_L"], ["Raptor",1,"raise_R"], ["Raptor",2,"point_L"], ["supercharged",1,"open"],
+ ["FX4",1,"present_R"], ["not",1,"shrug"], ["EcoBoost",1,"raise_L"], ["PowerBoost",1,"point_R"],
+ ["Lightning,",1,"present_L"], ["dead.",1,"shrug"], ["stopped",1,"raise_R"], ["generator",1,"open"],
+ ["America's",1,"point_L"], ["straight.",1,"raise_L"], ["King",2,"present_R"], ["hybrid",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["bigger",1],["dead.",1]],
+"nods": [["minute.",1],["tow.",1],["Maverick.",1],["trim.",1],["hybrid.",1],["dead.",1],["straight.",1]]
+}
