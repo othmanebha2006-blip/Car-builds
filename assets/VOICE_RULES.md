@@ -10,3 +10,8 @@
   so no word start or end is clipped (no "swallowed" words).
 - Do not change the voice: no de-esser, no click repair, no filtering, no loudness change (`"keep_voice": true`).
 - The old aggressive `tighten.py` (-40 dB, gaps > 90 ms -> 60 ms) and `clean_vo.py` are not used any more unless asked.
+
+## Character (character-only videos)
+- ALWAYS use the second character: Mecmation with the BLACK shirt
+  (`"shirt": [34, 34, 34]` in gestures.json; reference raw image:
+  projects/mecmation_landrover/raw/character_black_ref.png). Do not use the red shirt.
