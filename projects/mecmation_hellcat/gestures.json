@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["SRT",1,"point_L"], ["Racing",1,"open"],
+ ["Performance",1,"present_R"], ["RT",1,"point_R"], ["entry",1,"present_L"], ["Scat",1,"raise_R"],
+ ["60s,",1,"open"], ["Sinatra's",1,"present_R"], ["392",1,"point_L"], ["cubic",1,"raise_L"],
+ ["Hemi",1,"open"], ["Hellcat,",1,"raise_R"], ["World",1,"present_L"], ["Grumman",1,"point_R"],
+ ["supercharger,",1,"open"], ["700",1,"raise_L"], ["Redeye",1,"point_L"], ["spot",1,"present_R"],
+ ["badge.",1,"open"], ["Demon",1,"raise_R"], ["monster.",1,"hips"], ["1025",1,"raise_L"],
+ ["E85",1,"point_R"], ["Jailbreak",1,"present_L"], ["break",1,"open"], ["mix",1,"shrug"],
+ ["twist.",1,"raise_R"], ["died",1,"shrug"], ["six-cylinder",1,"point_L"], ["electric",1,"present_R"],
+ ["Daytona.",1,"open"], ["Today,",1,"raise_L"], ["Durango,",1,"point_R"], ["710",1,"raise_R"],
+ ["Durango",2,"present_L"], ["three-row",1,"open"], ["supercharged",1,"point_L"], ["options",2,"shrug"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["Hellcat,",1],["twist.",1],["1025",1]],
+"nods": [["minute.",1],["Division.",1],["up.",1],["V8.",1],["badge.",1],["want.",1],["2023.",1],["horsepower.",2]]
+}
