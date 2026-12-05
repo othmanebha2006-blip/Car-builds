@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["two",1,"open"], ["Tacoma",1,"point_L"],
+ ["best-selling",1,"raise_R"], ["decades.",1,"present_L"], ["Tundra",1,"point_R"], ["Texas.",1,"open"],
+ ["trims.",1,"raise_L"], ["SR",1,"point_L"], ["SR5",1,"present_R"], ["TRD",1,"raise_R"],
+ ["performance",1,"open"], ["Sport",1,"point_R"], ["Off-Road",1,"present_L"], ["Pre-Runner",1,"raise_L"],
+ ["desert",1,"open"], ["Pro",1,"raise_R"], ["Trail",1,"point_L"], ["camping.",1,"present_R"],
+ ["Limited",1,"point_R"], ["Platinum",1,"present_L"], ["Capstone",1,"raise_R"], ["engine.",1,"open"],
+ ["iForce",1,"point_L"], ["Max",1,"present_R"], ["twist.",1,"raise_L"], ["1794",1,"point_R"],
+ ["random",1,"shrug"], ["San",1,"present_L"], ["ranch",1,"open"], ["oldest",1,"raise_R"],
+ ["Spanish",1,"point_L"], ["New",1,"present_R"], ["Western-style",1,"open"], ["Tundra",3,"raise_L"],
+ ["full-size",1,"present_L"], ["hybrid",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["twist.",1],["1794",1],["Spanish",1]],
+"nods": [["minute.",1],["decades.",1],["Texas.",1],["division.",1],["off-roader.",1],["hybrid.",1],["match.",1]]
+}
