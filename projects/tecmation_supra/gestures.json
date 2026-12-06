@@ -1,0 +1,17 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["A40",1,"point_L"], ["1978.",1,"open"],
+ ["Celica",1,"present_R"], ["six-cylinder",1,"raise_R"], ["A60",1,"point_R"], ["pop-up",1,"raise_L"],
+ ["sharper",1,"present_L"], ["real",1,"open"], ["A70",1,"point_L"], ["behind",1,"present_R"],
+ ["turbo",1,"raise_R"], ["removable",1,"open"], ["legend.",1,"raise_L"], ["A80",1,"point_R"],
+ ["2JZ,",1,"present_L"], ["twin-turbo",1,"raise_R"], ["0-60",1,"point_L"], ["tuners",1,"open"],
+ ["1,000",1,"raise_L"], ["Movies",1,"present_R"], ["poster",1,"open"], ["gap.",1,"shrug"],
+ ["dropped,",1,"point_R"], ["ended",1,"present_L"], ["17",1,"raise_R"], ["twist.",1,"raise_L"],
+ ["A90",1,"point_L"], ["BMW.",1,"shrug"], ["Z4,",1,"present_R"], ["Austria,",1,"open"],
+ ["manual.",1,"raise_R"], ["GR",1,"point_R"], ["Racing,",1,"present_L"], ["A80",2,"raise_L"],
+ ["legend,",2,"open"], ["German",1,"present_R"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["legend.",1],["twist.",1],["17",1]],
+"nods": [["minute.",1],["engine.",1],["car.",1],["roof.",1],["car.",2],["Supra.",1],["manual.",1],["division.",1],["heart.",1]]
+}

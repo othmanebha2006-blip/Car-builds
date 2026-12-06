@@ -22,7 +22,7 @@ import stick_rig
 from stick_rig import StickRig, POSES
 stick_rig.MOUTH_SCALE = 1.0
 SPEC = json.load(open(f"{P}/gestures.json"))
-RIG = StickRig(f"{ROOT}/projects/rs5/cut/character.png",
+RIG = StickRig(f"{ROOT}/" + SPEC.get("character", "projects/rs5/cut/character.png"),
                shirt=tuple(SPEC["shirt"]) if SPEC.get("shirt") else None)   # e.g. "shirt": [34, 34, 34] = black-shirt Mecmation
 
 # ---------------------------------------------------------------- words (onset snapped to audible voice)

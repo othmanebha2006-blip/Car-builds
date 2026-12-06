@@ -12,6 +12,10 @@
 - The old aggressive `tighten.py` (-40 dB, gaps > 90 ms -> 60 ms) and `clean_vo.py` are not used any more unless asked.
 
 ## Character (character-only videos)
-- ALWAYS use the second character: Mecmation with the BLACK shirt
-  (`"shirt": [34, 34, 34]` in gestures.json; reference raw image:
-  projects/mecmation_landrover/raw/character_black_ref.png). Do not use the red shirt.
+The user runs TWO pages. Use whichever character the user gives for each video
+(if none is named, ask or use the one they last sent).
+- Page 1 - Mecmation, BLACK shirt: gestures.json `"shirt": [34, 34, 34]`
+  (reference: projects/mecmation_landrover/raw/character_black_ref.png).
+- Page 2 - Tecmation, NAVY shirt, beanie text "@Tecmation":
+  `"character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109]`
+  (reference: assets/characters/tecmation_reference.png). Project folders: projects/tecmation_*.
