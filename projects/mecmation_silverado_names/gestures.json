@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["number",1,"open"], ["1500",1,"point_L"],
+ ["half-ton.",1,"present_R"], ["2500HD",1,"raise_R"], ["towing",1,"hips"], ["trims.",1,"open"],
+ ["WT",1,"point_R"], ["Custom",1,"present_L"], ["LT",1,"raise_L"], ["RST",1,"point_L"],
+ ["sportier",1,"present_R"], ["LTZ",1,"raise_R"], ["High",1,"point_R"], ["off-road",1,"open"],
+ ["Trail",1,"present_L"], ["lift",1,"raise_L"], ["ZR2",1,"point_L"], ["serious",1,"hips"],
+ ["Z71",1,"present_R"], ["internal",1,"shrug"], ["hood,",1,"open"], ["TurboMax",1,"raise_R"],
+ ["Duramax",1,"point_R"], ["twist.",1,"raise_L"], ["1975",1,"present_L"], ["fanciest",1,"open"],
+ ["1999,",1,"point_L"], ["Sierra",1,"present_R"], ["badge.",1,"shrug"], ["Mexico,",1,"raise_R"],
+ ["Cheyenne.",1,"point_R"], ["1500",2,"present_L"], ["lifted",1,"raise_L"], ["diesel",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["twist.",1],["Cheyenne.",1],["1999,",1]],
+"nods": [["minute.",1],["half-ton.",1],["one.",1],["trim.",1],["off-roader.",1],["diesel.",1],["badge.",1],["engine.",1]]
+}
