@@ -16,6 +16,6 @@ The user runs TWO pages. Use whichever character the user gives for each video
 (if none is named, ask or use the one they last sent).
 - Page 1 - Mecmation, BLACK shirt: gestures.json `"shirt": [34, 34, 34]`
   (reference: projects/mecmation_landrover/raw/character_black_ref.png).
-- Page 2 - Tecmation, NAVY shirt, beanie text "@Tecmation":
+- Page 2 - Tecmation, NAVY shirt, beanie text "@Tecmation", WHEEL/RIM chest logo (not the steering wheel):
   `"character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109]`
   (reference: assets/characters/tecmation_reference.png). Project folders: projects/tecmation_*.
