@@ -1,0 +1,17 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["C1",1,"point_L"], ["1953,",1,"open"],
+ ["American",1,"present_R"], ["fiberglass",1,"raise_R"], ["300",1,"point_R"], ["hand",1,"present_L"],
+ ["6-cylinder,",1,"open"], ["V8",1,"raise_L"], ["icon.",1,"raise_R"], ["C2",1,"point_L"],
+ ["Stingray,",1,"present_R"], ["split",1,"open"], ["one",2,"raise_L"], ["C3",1,"point_R"],
+ ["shark-shaped",1,"present_L"], ["1982.",1,"open"], ["weak",1,"shrug"], ["Emissions",1,"present_R"],
+ ["C4",1,"point_L"], ["digital",1,"raise_R"], ["ZR1",1,"present_L"], ["Lotus-designed",1,"point_R"],
+ ["375",1,"raise_L"], ["C5",1,"point_L"], ["rear.",1,"open"], ["C6",1,"point_R"],
+ ["Z06",1,"present_R"], ["505",1,"raise_R"], ["638.",1,"raise_L"], ["C7",1,"point_L"],
+ ["Stingray",2,"present_L"], ["755",1,"raise_R"], ["twist.",1,"raise_L"], ["C8",1,"point_R"],
+ ["67",1,"open"], ["behind",1,"present_R"], ["dual",1,"raise_L"], ["manual.",1,"shrug"],
+ ["C3",2,"point_L"], ["classic,",1,"open"], ["supercar",1,"point_R",3.0]
+],
+"brows": [["Every",1],["icon.",1],["twist.",1],["67",1]],
+"nods": [["minute.",1],["body.",1],["1955.",1],["year.",2],["1982.",1],["70s.",1],["rear.",1],["horsepower.",3],["manual.",1]]
+}
