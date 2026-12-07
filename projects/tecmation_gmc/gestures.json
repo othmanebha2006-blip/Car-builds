@@ -1,0 +1,17 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["only",1,"open"], ["General",1,"point_L"],
+ ["1911.",1,"present_R"], ["pickups.",1,"open"], ["Canyon",1,"point_R"], ["Sierra",1,"present_L"],
+ ["HD",1,"raise_R"], ["skin,",1,"shrug"], ["Silverado.",1,"point_L"], ["SUVs.",2,"open"],
+ ["Terrain",1,"point_R"], ["Acadia",1,"present_R"], ["Yukon",1,"raise_L"], ["extra-long",1,"open"],
+ ["trims.",1,"raise_R"], ["Pro",1,"point_L"], ["SLE",1,"present_L"], ["SLT",1,"point_R"],
+ ["phasing",1,"shrug"], ["Elevation,",1,"present_R"], ["AT4",1,"raise_L"], ["lift.",1,"open"],
+ ["AT4X",1,"point_L"], ["Denali",1,"raise_R"], ["tallest",1,"present_L"], ["Alaskan",1,"point_R"],
+ ["high",1,"raise_L"], ["Ultimate",1,"open"], ["twist.",1,"raise_R"], ["1999,",1,"point_L"],
+ ["Lincoln",1,"present_R"], ["three",1,"open"], ["Hummer",1,"raise_L"], ["electric.",1,"present_L"],
+ ["1500",2,"point_R"], ["Ultimate",2,"raise_R"], ["top",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["Denali",1],["twist.",1],["Hummer",1]],
+"nods": [["minute.",1],["1911.",1],["duty.",1],["version.",1],["trim.",1],["off-roader.",1],["everything.",1],["electric.",1],["level.",1]]
+}
