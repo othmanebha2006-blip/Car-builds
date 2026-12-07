@@ -1,4 +1,4 @@
-{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+{"keep_voice": true, "shirt": [34, 34, 34],
 "gestures": [
  ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["only",1,"open"], ["General",1,"point_L"],
  ["1911.",1,"present_R"], ["pickups.",1,"open"], ["Canyon",1,"point_R"], ["Sierra",1,"present_L"],
