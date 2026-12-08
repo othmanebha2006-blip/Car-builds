@@ -1,0 +1,17 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Bonus-Built",1,"point_L"], ["1948.",1,"open"],
+ ["ground",1,"present_R"], ["F-100",1,"point_R"], ["name.",1,"raise_R"], ["Styleside",1,"point_L"],
+ ["flat",1,"open"], ["fenders",1,"shrug"], ["Dentside",1,"point_R"], ["Super",1,"present_L"],
+ ["F-150",1,"raise_L"], ["king.",1,"raise_R"], ["1977,",1,"point_L"], ["best-selling",1,"present_R"],
+ ["any",1,"open"], ["Bricknose",1,"point_R"], ["lighter.",1,"present_L"], ["rounded",1,"raise_L"],
+ ["third",1,"point_L"], ["heavy",1,"hips"], ["Duty",1,"raise_R"], ["diesel.",1,"open"],
+ ["2011",1,"point_R"], ["EcoBoost",1,"present_R"], ["365",1,"raise_L"], ["steel",1,"point_L"],
+ ["aluminium",1,"present_L"], ["700",1,"raise_R"], ["hybrid",1,"open"], ["PowerBoost.",1,"point_R"],
+ ["twist.",1,"raise_L"], ["Lightning",1,"present_R"], ["no",1,"shrug"], ["badge.",1,"open"],
+ ["Dentside",2,"point_L"], ["workhorse,",1,"present_L"], ["battery",1,"raise_R"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["king.",1],["twist.",1],["no",1]],
+"nods": [["minute.",1],["up.",1],["out.",1],["kind.",1],["cab.",1],["horsepower.",1],["pounds.",1],["badge.",1],["pack.",1]]
+}
