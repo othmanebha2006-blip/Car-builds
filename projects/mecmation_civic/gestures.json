@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["citizens",1,"open"], ["longest-running",1,"raise_R"],
+ ["1972,",1,"point_L"], ["oil",1,"shrug"], ["sedan",1,"present_R"], ["hatchback.",1,"present_L"],
+ ["trims.",1,"open"], ["LX",1,"point_R"], ["Sport",1,"raise_L"], ["no",1,"shrug"],
+ ["Hybrid",1,"point_L"], ["200",1,"raise_R"], ["Touring",1,"present_R"], ["leather",1,"open"],
+ ["fun",1,"raise_L"], ["Si",1,"point_R"], ["Injection.",1,"present_L"], ["manual",1,"raise_R"],
+ ["Type",1,"point_L"], ["dog.",1,"hips"], ["315",1,"raise_L"], ["track.",1,"open"],
+ ["racing,",1,"point_R"], ["red",1,"present_R"], ["Formula",1,"raise_R"], ["1965.",1,"point_L"],
+ ["white,",1,"present_L"], ["twist.",1,"raise_L"], ["1997,",1,"point_R"], ["Japan.",1,"open"],
+ ["Americans",1,"shrug"], ["2017,",1,"raise_R"], ["Hatchback",1,"present_R"], ["luxury",1,"open"],
+ ["Type",4,"point_L"], ["track.",2,"raise_L"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["fun",1],["twist.",1],["Formula",1]],
+"nods": [["minute.",1],["car.",2],["crisis.",1],["power.",1],["screen.",1],["only.",1],["car.",4],["car.",3],["arrived.",1]]
+}
