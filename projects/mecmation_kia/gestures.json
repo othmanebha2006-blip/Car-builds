@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["rising",1,"raise_R"], ["Ki",1,"point_L"],
+ ["A",1,"point_R"], ["no,",1,"shrug"], ["KN.",1,"open"], ["confused",1,"shrug"],
+ ["30,000",1,"raise_L"], ["dealers",1,"present_R"], ["models.",1,"open"], ["K4",1,"point_L"],
+ ["Seltos",1,"present_L"], ["Sorento",1,"point_R"], ["Italy.",1,"open"], ["Telluride",1,"raise_R"],
+ ["Colorado.",1,"present_R"], ["Carnival",1,"point_L"], ["multi-purpose",1,"shrug"], ["EV",1,"raise_L"],
+ ["trims.",1,"open"], ["LX",1,"point_R"], ["EX",1,"present_L"], ["SX",1,"raise_R"],
+ ["Prestige",1,"point_L"], ["X-Line",1,"present_R"], ["X-Pro",1,"raise_L"], ["GT-Line",1,"shrug"],
+ ["actually",1,"point_R"], ["twist.",1,"raise_L"], ["Georgia,",1,"present_L"], ["2020",1,"raise_R"],
+ ["Korean",1,"open"], ["Super",1,"point_L"], ["Telluride",3,"present_R"], ["biggest",1,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["no,",1],["twist.",1],["Korean",1]],
+"nods": [["minute.",1],["Asia.",2],["car?",1],["Italy.",1],["vehicle.",1],["top.",1],["sporty.",2],["it.",2],["off-road.",1]]
+}
