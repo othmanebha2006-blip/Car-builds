@@ -3,6 +3,7 @@ with exactly the motion used in the Silverado / G70 videos (tools/render_silvera
 
 usage: python render_char_only.py PROJECT_DIR [OUT.mp4]
 needs PROJECT_DIR/build/vo_tight.wav, build/words.json (align_words.py) and gestures.json"""
+import os
 import json, math, os, random, re, subprocess, sys
 from multiprocessing import Pool
 import numpy as np, soundfile as sf
@@ -11,7 +12,7 @@ from num2words import num2words
 
 ROOT = "/home/user/Car-builds"
 P = os.path.abspath(sys.argv[1]); BUILD = f"{P}/build"
-W, H, FPS = 1080, 1920, 30
+W, H, FPS = 1080, 1920, int(os.environ.get("FPS", 60))
 CHAR_H = 1480                      # character height on screen (feet to hat)
 FEET = 1830
 VO_DUR = sf.info(f"{BUILD}/vo_tight.wav").duration
@@ -72,15 +73,48 @@ NF = int(TOTAL * FPS) + 2
 MOUTH = np.ones(NF, int)
 for w in WORDS:
     f0, f1 = int(round(w["S"] * FPS)), max(int(round(w["E"] * FPS)), int(round(w["S"] * FPS)) + 2)
-    seq = _visemes(w["w"]); n = max(1, min(len(seq), (f1 - f0) // 2))
+    seq = _visemes(w["w"]); n = max(1, min(len(seq), int((f1 - f0) / FPS / 0.085)))
     pick = [seq[int(k * len(seq) / n)] for k in range(n)]
     for k, v in enumerate(pick):
         MOUTH[f0 + (f1 - f0) * k // n: f0 + (f1 - f0) * (k + 1) // n] = v
 
 # the mouth rests whenever the voice is really silent during the frame (no open mouth over pauses)
+_sil = np.zeros(NF, bool)
 for _fi in range(NF):
     q0, q1 = int(_fi / FPS * 200), int((_fi + 1) / FPS * 200)
-    if q0 >= _n5 or _db5[q0:min(q1, _n5)].max() < -45: MOUTH[_fi] = 1
+    _sil[_fi] = q0 >= _n5 or _db5[q0:min(q1, _n5)].max() < -45
+# close only on real silence (>= 50 ms), not on tiny dips inside words -> no flapping
+_i = 0
+while _i < NF:
+    if _sil[_i]:
+        _j = _i
+        while _j < NF and _sil[_j]: _j += 1
+        if (_j - _i) / FPS >= 0.05 or _j >= NF or _i == 0: MOUTH[_i:_j] = 1
+        _i = _j
+    else: _i += 1
+
+# smoothing: every mouth shape is held at least MIN_HOLD (short flickers merge into the previous shape)
+MIN_HOLD = max(2, int(round(0.075 * FPS)))
+def _runs(a):
+    r = []; i = 0
+    while i < len(a):
+        j = i
+        while j < len(a) and a[j] == a[i]: j += 1
+        r.append([a[i], i, j]); i = j
+    return r
+for _pass in range(3):
+    R = _runs(MOUTH)
+    for k, (v, i, j) in enumerate(R):
+        if j - i < MIN_HOLD and v != 1 and k > 0:
+            MOUTH[i:j] = R[k - 1][0] if R[k - 1][0] != 1 or k + 1 >= len(R) else R[k + 1][0]
+# cross-fade between shapes over XF frames (about 35 ms)
+XF = max(1, int(round(0.035 * FPS)))
+MIX = [None] * NF
+for v, i, j in _runs(MOUTH):
+    if i == 0: continue
+    pv = MOUTH[i - 1]
+    for k in range(XF):
+        if i + k < j: MIX[i + k] = (int(pv), int(v), (k + 1) / (XF + 1))
 
 # ---------------------------------------------------------------- body motion (Silverado / G70 rules)
 def ease_io(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
@@ -131,7 +165,8 @@ SCALE = CHAR_H / RIG.h
 def render(fi):
     t = fi / FPS
     dx, dy, tilt, brow, blink = head(t)
-    im = RIG.pose(arm_pose(t), int(MOUTH[min(fi, NF - 1)]), blink, brow, head_dx=dx, head_dy=dy, tilt=tilt, sway=0.25 * dx)
+    _f = min(fi, NF - 1)
+    im = RIG.pose(arm_pose(t), int(MOUTH[_f]), blink, brow, head_dx=dx, head_dy=dy, tilt=tilt, sway=0.25 * dx, mouth_mix=MIX[_f])
     w, h = int(im.width * SCALE), int(im.height * SCALE)
     fr = Image.new("RGBA", (W, H), (255, 255, 255, 255))
     fr.alpha_composite(im.resize((w, h), Image.LANCZOS), (int(W / 2 - w / 2), int(FEET - h)))

@@ -19,3 +19,8 @@ The user runs TWO pages. Use whichever character the user gives for each video
 - Page 2 - Tecmation, NAVY shirt, beanie text "@Tecmation", WHEEL/RIM chest logo (not the steering wheel):
   `"character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109]`
   (reference: assets/characters/tecmation_reference.png). Project folders: projects/tecmation_*.
+
+## Video / mouth (character-only videos)
+- Render at 60 fps (render_char_only.py default; FPS env overrides).
+- Smooth mouth: each mouth shape is held >= 75 ms (short flickers merge), shapes cross-fade over ~35 ms,
+  the mouth closes only on real silence >= 50 ms, about one shape per 85 ms inside a word.

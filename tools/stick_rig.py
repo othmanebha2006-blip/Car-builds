@@ -265,7 +265,16 @@ class StickRig:
         layer.alpha_composite(hand, (int(round(W2[0] - W[0])), int(round(W2[1] - W[1]))))
 
     # ------------------------------------------------------------------ pose
-    def pose(self, arms=None, viseme=1, blink=False, brow=0.0, head_dx=0.0, head_dy=0.0, tilt=0.0, sway=0.0):
+    def face_mix(self, v_from, v_to, mix, blink=False, brow=0.0):
+        """cross-fade between two mouth shapes (mix 0 -> v_from, 1 -> v_to) for smooth talking at 60 fps"""
+        if v_from == v_to or mix >= 0.999: return self.face(v_to, blink, brow)
+        if mix <= 0.001: return self.face(v_from, blink, brow)
+        key = ("mix", v_from, v_to, round(mix, 2), blink, round(brow, 1))
+        if key not in self._face_cache:
+            self._face_cache[key] = Image.blend(self.face(v_from, blink, brow), self.face(v_to, blink, brow), mix)
+        return self._face_cache[key]
+
+    def pose(self, arms=None, viseme=1, blink=False, brow=0.0, head_dx=0.0, head_dy=0.0, tilt=0.0, sway=0.0, mouth_mix=None):
         """arms: dict side -> (out, bend). head_dx: sideways drift of the head in px, produced by leaning the whole
         upper body (torso + arms + head) about the hips; head_dy / tilt: nod and tilt about the chin. 'sway' is kept
         for API compatibility (the torso already follows the lean). Returns an RGBA canvas (w + 2*PAD, h + TOP)."""
@@ -273,7 +282,7 @@ class StickRig:
         upper = self.body.copy()
         for side in ("L", "R"):
             self.draw_arm(upper, side, *arms[side])
-        h = self.face(viseme, blink, brow)
+        h = self.face_mix(*mouth_mix, blink, brow) if mouth_mix else self.face(viseme, blink, brow)
         if abs(tilt) > 0.05: h = h.rotate(tilt, resample=Image.BILINEAR, center=self.head_pivot)
         upper.alpha_composite(h, (0, int(round(head_dy))))
         lean = -math.degrees(math.atan2(head_dx, self.c["lean_radius"]))
