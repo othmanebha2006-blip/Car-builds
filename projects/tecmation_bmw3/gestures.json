@@ -1,0 +1,17 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["explained.",1,"raise_L"], ["E21",1,"point_L"], ["1975,",1,"open"],
+ ["rear-wheel",1,"present_R"], ["02",1,"point_R"], ["6-cylinder.",1,"raise_R"], ["E30",1,"point_L"],
+ ["love",1,"raise_L"], ["boxy",1,"open"], ["4-door",1,"present_L"], ["diesel.",1,"point_R"],
+ ["million",1,"raise_R"], ["E36",1,"point_L"], ["cheaper",1,"shrug"], ["compact",1,"present_R"],
+ ["legend,",1,"raise_L"], ["E46",1,"point_R"], ["smooth",1,"open"], ["50/50",1,"present_L"],
+ ["turbo,",1,"raise_R"], ["E90",1,"point_L"], ["335i",1,"present_R"], ["300",1,"raise_L"],
+ ["F30",1,"point_R"], ["four-cylinder",1,"open"], ["G20",1,"point_L"], ["heavier,",1,"hips"],
+ ["M340i",1,"present_R"], ["382",1,"raise_R"], ["twist.",1,"raise_L"], ["coupe",1,"point_R"],
+ ["four",1,"present_L"], ["only",1,"shrug"], ["E30",2,"point_L"], ["classic,",1,"open"],
+ ["G20",2,"present_R"], ["recipe",1,"raise_R"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["legend,",1],["twist.",1],["382",1]],
+"nods": [["explained.",1],["6-cylinder.",1],["diesel.",1],["built.",1],["1994.",1],["balance.",1],["hp.",1],["engine.",1],["hp.",2],["estate.",1],["hybrid.",2]]
+}
