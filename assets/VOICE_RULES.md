@@ -22,5 +22,5 @@ The user runs TWO pages. Use whichever character the user gives for each video
 
 ## Video / mouth (character-only videos)
 - Render at 60 fps (render_char_only.py default; FPS env overrides).
-- Smooth mouth: each mouth shape is held >= 75 ms (short flickers merge), shapes cross-fade over ~35 ms,
-  the mouth closes only on real silence >= 50 ms, about one shape per 85 ms inside a word.
+- Mouth: the CLASSIC track (same as the earlier videos: new shape every ~67 ms, closes on any silent
+  33 ms frame), shown at 60 fps. The user rejected the slower 'smoothed' mouth (min hold / cross-fade).

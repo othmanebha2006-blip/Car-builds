@@ -70,51 +70,23 @@ def _visemes(word):
     return keep or [2]
 
 NF = int(TOTAL * FPS) + 2
-MOUTH = np.ones(NF, int)
+# mouth = exactly the classic track of the earlier videos: built on a 30 fps grid (a new shape every 2 grid
+# frames, closed on any silent grid frame), then shown at the output frame rate (60 fps -> each shape x2)
+MFPS = 30
+NM = int(TOTAL * MFPS) + 2
+_M = np.ones(NM, int)
 for w in WORDS:
-    f0, f1 = int(round(w["S"] * FPS)), max(int(round(w["E"] * FPS)), int(round(w["S"] * FPS)) + 2)
-    seq = _visemes(w["w"]); n = max(1, min(len(seq), int((f1 - f0) / FPS / 0.085)))
+    f0, f1 = int(round(w["S"] * MFPS)), max(int(round(w["E"] * MFPS)), int(round(w["S"] * MFPS)) + 2)
+    seq = _visemes(w["w"]); n = max(1, min(len(seq), (f1 - f0) // 2))
     pick = [seq[int(k * len(seq) / n)] for k in range(n)]
     for k, v in enumerate(pick):
-        MOUTH[f0 + (f1 - f0) * k // n: f0 + (f1 - f0) * (k + 1) // n] = v
-
+        _M[f0 + (f1 - f0) * k // n: f0 + (f1 - f0) * (k + 1) // n] = v
 # the mouth rests whenever the voice is really silent during the frame (no open mouth over pauses)
-_sil = np.zeros(NF, bool)
-for _fi in range(NF):
-    q0, q1 = int(_fi / FPS * 200), int((_fi + 1) / FPS * 200)
-    _sil[_fi] = q0 >= _n5 or _db5[q0:min(q1, _n5)].max() < -45
-# close only on real silence (>= 50 ms), not on tiny dips inside words -> no flapping
-_i = 0
-while _i < NF:
-    if _sil[_i]:
-        _j = _i
-        while _j < NF and _sil[_j]: _j += 1
-        if (_j - _i) / FPS >= 0.05 or _j >= NF or _i == 0: MOUTH[_i:_j] = 1
-        _i = _j
-    else: _i += 1
-
-# smoothing: every mouth shape is held at least MIN_HOLD (short flickers merge into the previous shape)
-MIN_HOLD = max(2, int(round(0.075 * FPS)))
-def _runs(a):
-    r = []; i = 0
-    while i < len(a):
-        j = i
-        while j < len(a) and a[j] == a[i]: j += 1
-        r.append([a[i], i, j]); i = j
-    return r
-for _pass in range(3):
-    R = _runs(MOUTH)
-    for k, (v, i, j) in enumerate(R):
-        if j - i < MIN_HOLD and v != 1 and k > 0:
-            MOUTH[i:j] = R[k - 1][0] if R[k - 1][0] != 1 or k + 1 >= len(R) else R[k + 1][0]
-# cross-fade between shapes over XF frames (about 35 ms)
-XF = max(1, int(round(0.035 * FPS)))
+for _fi in range(NM):
+    q0, q1 = int(_fi / MFPS * 200), int((_fi + 1) / MFPS * 200)
+    if q0 >= _n5 or _db5[q0:min(q1, _n5)].max() < -45: _M[_fi] = 1
+MOUTH = np.array([_M[min(int(fi * MFPS / FPS), NM - 1)] for fi in range(NF)])
 MIX = [None] * NF
-for v, i, j in _runs(MOUTH):
-    if i == 0: continue
-    pv = MOUTH[i - 1]
-    for k in range(XF):
-        if i + k < j: MIX[i + k] = (int(pv), int(v), (k + 1) / (XF + 1))
 
 # ---------------------------------------------------------------- body motion (Silverado / G70 rules)
 def ease_io(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
