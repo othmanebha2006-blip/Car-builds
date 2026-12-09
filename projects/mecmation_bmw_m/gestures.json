@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Motorsport.",1,"raise_R"], ["1972,",1,"point_L"],
+ ["M1",1,"present_R"], ["1978.",1,"open"], ["V12",1,"point_R"], ["McLaren",1,"raise_L"],
+ ["simple.",1,"open"], ["number",1,"present_L"], ["M2",1,"point_L"], ["best-selling",1,"raise_R"],
+ ["M3",1,"point_R"], ["M4",1,"present_R"], ["touring",1,"open"], ["M5",1,"point_L"],
+ ["717",1,"raise_L"], ["X5M",1,"present_L"], ["M8,",1,"point_R"], ["gone.",1,"shrug"],
+ ["XM",1,"raise_R"], ["powerful",1,"open"], ["Competition",1,"point_L"], ["killing",1,"shrug"],
+ ["standard.",1,"present_R"], ["CS",1,"raise_L"], ["Performance.",1,"point_R"], ["not",1,"shrug"],
+ ["Sport",1,"present_L"], ["twist.",1,"raise_R"], ["electric,",1,"point_L"], ["four",1,"open"],
+ ["worry,",1,"present_R"], ["petrol",1,"raise_L"], ["M2",2,"point_R"], ["smallest",1,"present_L"],
+ ["first",2,"raise_R"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["McLaren",1],["twist.",1],["717",1]],
+"nods": [["minute.",1],["Motorsport.",1],["1978.",1],["car.",3],["estate.",1],["SUVs.",1],["all.",1],["standard.",1],["trim.",1],["too.",1],["ever.",1]]
+}
