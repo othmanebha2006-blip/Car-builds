@@ -1,0 +1,17 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["explained.",1,"raise_L"], ["1967",1,"point_L"], ["answer",1,"open"],
+ ["Mustang.",1,"point_R"], ["1970",1,"present_R"], ["longer",1,"open"], ["1981.",1,"raise_R"],
+ ["1982",1,"point_L"], ["four-cylinder.",1,"shrug"], ["IROC-Z",1,"raise_L"], ["performance",1,"present_L"],
+ ["1993",1,"point_R"], ["LS1",1,"present_R"], ["305",1,"raise_R"], ["gap.",1,"shrug"],
+ ["2002,",1,"point_L"], ["seven",1,"open"], ["2010",1,"point_R"], ["Retro-styled",1,"present_L"],
+ ["movie",1,"raise_L"], ["Bumblebee",1,"present_R"], ["ZL1",1,"point_L"], ["580",1,"raise_R"],
+ ["2016",1,"point_R"], ["lighter",1,"open"], ["Cadillac",1,"present_L"], ["650",1,"raise_L"],
+ ["twist.",1,"raise_R"], ["2024,",1,"point_L"], ["Challenger",1,"present_R"], ["alone.",1,"open"],
+ ["joke",1,"shrug"], ["vicious",1,"raise_L"], ["eats",1,"point_R"], ["rival,",1,"present_L"],
+ ["fight",1,"raise_R"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["IROC-Z",1],["twist.",1],["vicious",1]],
+"nods": [["Mustang.",1],["1981.",1],["back.",1],["horsepower.",1],["Camaro.",2],["Transformers.",1],["ATS.",1],["alone.",1],["Mustangs.",1],["horsepower.",4]]
+}
