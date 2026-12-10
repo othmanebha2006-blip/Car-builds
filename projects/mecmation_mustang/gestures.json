@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["two",1,"open"], ["muscle",1,"point_L"],
+ ["Mach-E.",1,"point_R"], ["fastback,",1,"present_R"], ["convertible,",1,"present_L"], ["rear-wheel",1,"raise_R"],
+ ["EcoBoost",1,"point_L"], ["315",1,"raise_L"], ["GT",1,"point_R"], ["480",1,"raise_R"],
+ ["Premium",1,"present_L"], ["RTR",1,"point_L"], ["faster",1,"open"], ["Dark",1,"raise_L"],
+ ["track",1,"present_R"], ["500",1,"raise_R"], ["non-supercharged",1,"open"], ["SC",1,"point_R"],
+ ["795",1,"raise_L"], ["$100,000.",1,"shrug"], ["GTD",1,"point_L"], ["800",1,"raise_R"],
+ ["Mach-E.",2,"present_R"], ["electric",1,"open"], ["Select",1,"point_R"], ["Premium",2,"present_L"],
+ ["Rally",1,"raise_L"], ["fastest.",1,"point_L"], ["twist.",1,"raise_R"], ["outsells",1,"present_R"],
+ ["2024",1,"point_R"], ["arguing",1,"shrug"], ["GT",3,"raise_L"], ["drop-top",1,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["Dark",1],["twist.",1],["$100,000.",1]],
+"nods": [["minute.",1],["Mach-E.",1],["drive.",1],["horsepower.",2],["interior.",1],["Mustangs.",1],["horsepower.",5],["fastest.",1],["it.",3],["interior.",2]]
+}

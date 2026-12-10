@@ -21,6 +21,5 @@ The user runs TWO pages. Use whichever character the user gives for each video
   (reference: assets/characters/tecmation_reference.png). Project folders: projects/tecmation_*.
 
 ## Video / mouth (character-only videos)
-- Render at 60 fps (render_char_only.py default; FPS env overrides).
-- Mouth: the CLASSIC track (same as the earlier videos: new shape every ~67 ms, closes on any silent
-  33 ms frame), shown at 60 fps. The user rejected the slower 'smoothed' mouth (min hold / cross-fade).
+- Render at 30 fps with the classic mouth, EXACTLY like the early videos (those got views).
+  The user rejected the 60 fps versions (BMW M, BMW 3 Series): no 60 fps, no mouth smoothing.

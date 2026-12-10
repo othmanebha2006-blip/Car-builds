@@ -12,7 +12,7 @@ from num2words import num2words
 
 ROOT = "/home/user/Car-builds"
 P = os.path.abspath(sys.argv[1]); BUILD = f"{P}/build"
-W, H, FPS = 1080, 1920, int(os.environ.get("FPS", 60))
+W, H, FPS = 1080, 1920, int(os.environ.get("FPS", 30))
 CHAR_H = 1480                      # character height on screen (feet to hat)
 FEET = 1830
 VO_DUR = sf.info(f"{BUILD}/vo_tight.wav").duration
