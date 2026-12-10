@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Compass",1,"point_L"], ["Cherokee",1,"present_R"],
+ ["hybrid",1,"open"], ["Grand",1,"raise_R"], ["third",1,"point_R"], ["Wrangler",1,"present_L"],
+ ["removable",1,"open"], ["Gladiator",1,"point_L"], ["Wagoneer",1,"raise_L"], ["luxury",1,"open"],
+ ["Recon",1,"point_R"], ["electric.",1,"present_R"], ["trims.",1,"open"], ["Sport",1,"point_L"],
+ ["Sahara",1,"present_L"], ["Willys",1,"raise_R"], ["Rubicon",1,"point_R"], ["California.",1,"open"],
+ ["X",1,"raise_L"], ["392",1,"point_L"], ["470",1,"raise_R"], ["$80,000.",1,"shrug"],
+ ["Trailhawk",1,"present_R"], ["Mojave",1,"point_R"], ["desert.",1,"open"], ["Limited,",1,"present_L"],
+ ["Summit",1,"raise_L"], ["Trail",2,"point_L"], ["twist.",1,"raise_R"], ["4xE",1,"present_R"],
+ ["best-selling",1,"raise_L"], ["killed",1,"shrug"], ["gas",1,"point_R"], ["Rubicon",4,"present_L"],
+ ["nicer",1,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["$80,000.",1],["twist.",1],["killed",1]],
+"nods": [["minute.",1],["now.",1],["row.",1],["roof.",1],["truck.",1],["electric.",1],["California.",1],["Jeeps.",1],["tests.",1],["only.",2],["interior.",1]]
+}
