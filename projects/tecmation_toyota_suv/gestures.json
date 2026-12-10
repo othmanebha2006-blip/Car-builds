@@ -1,0 +1,17 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Corolla",1,"point_L"], ["tall",1,"raise_R"],
+ ["C-HR",1,"point_R"], ["electric",1,"open"], ["RAV4",1,"present_R"], ["hybrid",2,"present_L"],
+ ["Crown",1,"point_L"], ["fancy",1,"raise_L"], ["Highlander",1,"point_R"], ["Grand",1,"raise_R"],
+ ["4Runner",1,"present_R"], ["tough",1,"hips"], ["Land",1,"point_L"], ["retro",1,"open"],
+ ["Sequoia",1,"raise_L"], ["trims.",1,"open"], ["LE",1,"point_R"], ["XLE",1,"present_L"],
+ ["XSE",1,"raise_R"], ["Platinum",1,"present_R"], ["Capstone",1,"point_L"], ["Woodland",1,"raise_L"],
+ ["GR",1,"point_R"], ["Racing",1,"present_L"], ["TRD",1,"raise_R"], ["Pro",1,"point_L"],
+ ["Trail",1,"present_R"], ["1958",1,"raise_L"], ["America.",1,"open"], ["Prime",1,"point_R"],
+ ["dropped",1,"shrug"], ["twist.",1,"raise_R"], ["Recreational",1,"present_L"], ["front-wheel",1,"shrug"],
+ ["outsold",1,"raise_L"], ["F-150.",1,"point_L"], ["Woodland",2,"present_R"], ["outdoor",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["Sequoia",1],["twist.",1],["outsold",1]],
+"nods": [["Corolla.",2],["hybrid.",2],["row.",1],["biggest.",1],["trims.",2],["clearance.",1],["overlanding.",1],["America.",1],["name.",2],["F-150.",1],["drive.",4]]
+}
