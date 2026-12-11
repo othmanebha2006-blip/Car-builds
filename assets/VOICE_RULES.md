@@ -23,3 +23,6 @@ The user runs TWO pages. Use whichever character the user gives for each video
 ## Video / mouth (character-only videos)
 - Render at 30 fps with the classic mouth, EXACTLY like the early videos (those got views).
   The user rejected the 60 fps versions (BMW M, BMW 3 Series): no 60 fps, no mouth smoothing.
+- Slow-paced voices (ElevenLabs): when the user asks to cut pauses and the voice still sounds slow, use the
+  firmer setting `cut_pauses.py IN OUT -40 0.08 0.06` (gaps under -40 dB >= 80 ms -> 60 ms). The user said
+  the default (-47 / 150 ms) "didn't cut" on the Nissan voice.
