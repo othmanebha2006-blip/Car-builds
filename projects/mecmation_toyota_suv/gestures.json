@@ -1,4 +1,4 @@
-{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+{"keep_voice": true, "shirt": [34, 34, 34],
 "gestures": [
  ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Corolla",1,"point_L"], ["tall",1,"raise_R"],
  ["C-HR",1,"point_R"], ["electric",1,"open"], ["RAV4",1,"present_R"], ["hybrid",2,"present_L"],
