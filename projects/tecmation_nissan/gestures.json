@@ -1,0 +1,16 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Kix",1,"point_L"], ["cheapest",1,"open"],
+ ["$24,000.",1,"raise_R"], ["Sentra",1,"point_R"], ["only",1,"present_R"], ["Altima",1,"point_L"],
+ ["out.",1,"shrug"], ["Rogue",1,"present_L"], ["best",1,"raise_L"], ["218,000",1,"raise_R"],
+ ["Plug-in",1,"point_R"], ["Mitsubishi.",1,"shrug"], ["Murano",1,"point_L"], ["Pathfinder",1,"present_R"],
+ ["families.",1,"open"], ["Armada",1,"raise_L"], ["eight",1,"present_L"], ["Frontier",1,"point_R"],
+ ["truck.",1,"open"], ["Z",1,"raise_R"], ["Z-Nismo",1,"point_L"], ["Leaf",1,"present_R"],
+ ["303",1,"raise_L"], ["twist.",1,"raise_R"], ["shrinking",1,"shrug"], ["Versa,",1,"point_R"],
+ ["GT-R",1,"present_L"], ["gone,",1,"open"], ["next.",1,"point_L"], ["Xterra",1,"raise_L"],
+ ["SUVs,",1,"present_R"], ["truck,",1,"open"], ["sports",2,"point_R"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["Mitsubishi.",1],["twist.",1],["Xterra",1]],
+"nods": [["minute.",1],["sedan.",2],["out.",1],["year.",1],["Mitsubishi.",1],["rows.",1],["families.",1],["people.",1],["truck.",1],["range.",1],["next.",1],["car.",2]]
+}
