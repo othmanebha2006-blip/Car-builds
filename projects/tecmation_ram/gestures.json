@@ -1,0 +1,16 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["1500",1,"point_L"], ["everyday",1,"open"],
+ ["Hemi",1,"raise_R"], ["RHO",1,"point_R"], ["desert",1,"present_R"], ["540",1,"raise_L"],
+ ["TRX",1,"point_L"], ["super",1,"raise_R"], ["777",1,"present_L"], ["powerful",1,"open"],
+ ["Rumblebee",1,"point_R"], ["pavement.",1,"present_R"], ["2500",1,"raise_L"], ["towing.",1,"hips"],
+ ["Power",1,"point_L"], ["serious",1,"raise_R"], ["4500",1,"present_L"], ["dump",1,"open"],
+ ["ProMaster",1,"point_R"], ["City",1,"present_R"], ["REV",1,"raise_L"], ["extender",1,"open"],
+ ["Dakota",1,"point_L"], ["2011.",1,"shrug"], ["twist.",1,"raise_R"], ["killed",1,"shrug"],
+ ["hated",1,"raise_L"], ["screwed",1,"present_R"], ["back,",3,"raise_R"], ["protest.",1,"point_L"],
+ ["TRX",2,"present_L"], ["fastest,",1,"raise_L"], ["powerful",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["777",1],["twist.",1],["screwed",1]],
+"nods": [["minute.",1],["6.",2],["world.",1],["pavement.",1],["towing.",1],["off-road.",2],["back.",1],["board.",1],["2011.",1],["efficiency.",1],["Hemi.",3],["protest.",1],["buy.",1]]
+}
