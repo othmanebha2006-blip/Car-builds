@@ -1,0 +1,16 @@
+{"keep_voice": true, "character": "assets/characters/tecmation_character.png", "shirt": [46, 68, 109],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Impreza",1,"point_L"], ["cheapest",1,"open"],
+ ["Crosstrek",1,"point_R"], ["lifted",1,"raise_R"], ["Forester",1,"present_R"], ["Outback",1,"point_L"],
+ ["tall",1,"raise_L"], ["full",1,"open"], ["Ascent",1,"point_R"], ["eight",1,"present_L"],
+ ["WRX",1,"raise_R"], ["2.4-liter",1,"point_L"], ["BRZ",1,"present_R"], ["Toyota.",1,"open"],
+ ["electric",1,"raise_L"], ["Solterra",1,"point_R"], ["Trailseeker",1,"present_L"], ["Outback.",2,"shrug"],
+ ["Uncharted",1,"point_L"], ["300",1,"raise_R"], ["60",1,"present_R"], ["quicker",1,"raise_L"],
+ ["Legacy",1,"point_R"], ["gone.",1,"shrug"], ["twist.",1,"raise_R"], ["decades,",1,"open"],
+ ["except",1,"point_L"], ["front",1,"present_L"], ["221",1,"raise_L"], ["1996.",1,"point_R"],
+ ["classic",1,"open"], ["skip",1,"shrug"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["Solterra",1],["twist.",1],["1996.",1]],
+"nods": [["minute.",1],["buy.",1],["too.",1],["SUV.",2],["people.",1],["turbo.",1],["Toyota.",1],["ones.",1],["Subaru.",3],["gone.",1],["horsepower.",1],["1996.",1],["Uncharted.",4]]
+}
