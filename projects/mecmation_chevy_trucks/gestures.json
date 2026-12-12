@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Colorado",1,"point_L"], ["Silverado",1,"present_R"],
+ ["everyday",1,"open"], ["2500HD",1,"raise_R"], ["heavy-duty,",1,"hips"], ["dually",1,"point_R"],
+ ["30,000",1,"raise_L"], ["EV",1,"present_L"], ["trims.",1,"open"], ["WT",1,"point_L"],
+ ["Custom",1,"present_R"], ["LT",1,"raise_R"], ["RST",1,"point_R"], ["LTZ",1,"present_L"],
+ ["High",1,"raise_L"], ["off-road",1,"open"], ["Trail",1,"point_L"], ["lift",1,"raise_R"],
+ ["Z71",1,"present_R"], ["ZR2",1,"point_R"], ["race-style",1,"raise_L"], ["Bison",1,"present_L"],
+ ["American",1,"point_L"], ["capable",1,"open"], ["hood,",1,"raise_R"], ["TurboMax",1,"point_R"],
+ ["Duramax",1,"present_R"], ["twist.",1,"raise_L"], ["493",1,"raise_R"], ["cheapest",1,"point_L"],
+ ["fancy",1,"shrug"], ["heavier.",1,"open"], ["Bison",2,"present_L"], ["hardest",1,"raise_L"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["30,000",1],["twist.",1],["fancy",1]],
+"nods": [["minute.",1],["truck.",2],["pounds.",1],["one.",2],["buy.",1],["trim.",1],["tires.",1],["dampers.",1],["truck.",4],["diesel.",2],["heavier.",1],["trails.",1]]
+}
