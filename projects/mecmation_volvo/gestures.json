@@ -1,0 +1,17 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Latin",1,"point_L"], ["roll",1,"open"],
+ ["bearings,",1,"present_R"], ["iron.",1,"raise_R"], ["code.",1,"open"], ["XC",1,"point_R"],
+ ["engine.",1,"present_L"], ["EX",1,"point_L"], ["size.",1,"raise_L"], ["40",1,"present_R"],
+ ["60",1,"open"], ["90",1,"raise_R"], ["XC40",1,"point_R"], ["twins.",1,"shrug"],
+ ["badge",1,"present_L"], ["B5",1,"point_L"], ["power.",1,"raise_L"], ["T8",1,"point_R"],
+ ["charge.",1,"present_R"], ["dropped",1,"shrug"], ["trims.",1,"open"], ["Core",1,"point_L"],
+ ["Plus",1,"present_L"], ["Ultra",1,"raise_R"], ["Dark",1,"point_R"], ["chrome.",1,"open"],
+ ["Black",2,"present_R"], ["Cross",2,"raise_L"], ["crazy",1,"raise_R"], ["famous",1,"present_L"],
+ ["America,",1,"point_L"], ["SUVs.",1,"open"], ["gone.",1,"shrug"], ["XC90",1,"point_R"],
+ ["loaded",2,"raise_L"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["iron.",1],["crazy",1],["gone.",1]],
+"nods": [["minute.",1],["iron.",1],["engine.",1],["electric.",1],["three-row.",1],["twins.",1],["power.",1],["name.",3],["loaded.",1],["chrome.",1],["clearance.",1],["gone.",1],["trim.",2]]
+}
