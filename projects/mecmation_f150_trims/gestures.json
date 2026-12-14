@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["XL",1,"point_L"], ["STX",1,"point_R"],
+ ["same",1,"shrug"], ["XLT",1,"present_R"], ["everyday",1,"open"], ["Lariat",1,"raise_R"],
+ ["cowboy's",1,"present_L"], ["King",1,"point_L"], ["saddle",1,"open"], ["running",1,"raise_L"],
+ ["Platinum",1,"point_R"], ["chrome",1,"present_R"], ["off-road",1,"open"], ["Tremor",1,"point_L"],
+ ["bigger",1,"raise_R"], ["Raptor",1,"present_L"], ["desert",1,"open"], ["R",1,"point_R"],
+ ["720",1,"raise_L"], ["isn't.",1,"shrug"], ["FX4",1,"point_L"], ["workwear",1,"present_R"],
+ ["EcoBoost",1,"raise_R"], ["Coyote",1,"point_R"], ["PowerBoost",1,"present_L"], ["crazy",1,"raise_L"],
+ ["Texas,",1,"point_L"], ["Rhode",1,"open"], ["Luxembourg.",1,"raise_R"], ["fleet",1,"present_R"],
+ ["Lariat",3,"point_R"], ["leather",3,"present_L"], ["hybrid",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["cowboy's",1],["crazy",1],["Luxembourg.",1]],
+"nods": [["minute.",1],["truck.",1],["underneath.",1],["picture.",1],["rope.",1],["seats.",1],["tech.",1],["tires.",1],["horsepower.",1],["brand.",2],["hybrid.",1],["Luxembourg.",1],["trucks.",1],["engine.",1]]
+}
