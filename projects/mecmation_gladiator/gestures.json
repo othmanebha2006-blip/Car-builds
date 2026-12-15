@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Sport",1,"point_L"], ["Wrangler",1,"open"],
+ ["5-foot",1,"present_R"], ["S",1,"point_R"], ["Sahara",1,"present_L"], ["everyday",1,"open"],
+ ["Willys",1,"raise_R"], ["without",1,"shrug"], ["company",1,"point_L"], ["World",1,"raise_L"],
+ ["41",1,"present_R"], ["Rubicon",1,"point_R"], ["California.",1,"open"], ["Mojave",1,"raise_R"],
+ ["jumping",1,"raise_L"], ["X,",1,"point_L"], ["loaded",1,"open"], ["camera.",1,"present_L"],
+ ["Shadow",1,"point_R"], ["pulling",1,"hips"], ["Texas",1,"present_R"], ["badges.",1,"open"],
+ ["Rated",1,"point_L"], ["Desert",2,"raise_R"], ["only",1,"present_L"], ["crazy",1,"raise_L"],
+ ["roof",1,"point_R"], ["off.",1,"open"], ["doors",1,"present_R"], ["windshield",1,"raise_R"],
+ ["Mojave",4,"point_L"], ["loaded.",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["World",1],["crazy",1],["windshield",1]],
+"nods": [["minute.",1],["bed.",1],["comfort.",1],["driving.",1],["price.",1],["Jeeps.",2],["California.",1],["speed.",1],["camera.",1],["looks.",1],["tests.",1],["it.",3],["down.",1],["loaded.",2]]
+}
