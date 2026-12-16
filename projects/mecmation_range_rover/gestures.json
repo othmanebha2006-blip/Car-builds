@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["flagship.",1,"raise_R"], ["Sport",1,"point_L"],
+ ["road.",1,"open"], ["Velar",1,"point_R"], ["Evoque",1,"present_L"], ["trims.",1,"open"],
+ ["S",1,"point_L"], ["SE",1,"present_R"], ["HSE",1,"raise_L"], ["Dynamic",1,"point_R"],
+ ["not",1,"shrug"], ["Autobiography",1,"raise_R"], ["every",2,"open"], ["SV",1,"point_L"],
+ ["handcrafted",1,"present_L"], ["Black",1,"point_R"], ["Carbon",1,"present_R"], ["LWB",1,"raise_L"],
+ ["seven",1,"open"], ["engine.",1,"raise_R"], ["P",1,"point_L"], ["D",1,"point_R"],
+ ["P400",1,"present_L"], ["E",1,"raise_L"], ["EV",1,"present_R"], ["crazy",1,"raise_R"],
+ ["P530",1,"point_L"], ["twin-turbo",1,"open"], ["BMW.",1,"shrug"], ["killing",1,"shrug"],
+ ["electric",2,"present_L"], ["SV",5,"point_R"], ["handcrafted",2,"raise_L"], ["BMW",2,"open"],
+ ["follow",1,"point_R",3.0]
+],
+"brows": [["Every",1],["Autobiography",1],["crazy",1],["BMW.",1]],
+"nods": [["minute.",1],["flagship.",1],["road.",1],["smallest.",1],["luxury.",1],["power.",1],["get.",1],["team.",1],["kit.",1],["seats.",1],["horsepower.",1],["Rover.",4],["BMW.",1],["one.",4],["hood.",1]]
+}
