@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["SRT",1,"point_L"], ["Racing",1,"open"],
+ ["fastest",1,"raise_R"], ["RT",1,"point_R"], ["track.",1,"present_L"], ["Scat",1,"raise_L"],
+ ["Sinatra's",1,"present_R"], ["392",1,"point_L"], ["cubic",1,"open"], ["Hemi",1,"raise_R"],
+ ["Hellcat",2,"hips"], ["fighter",1,"present_L"], ["Grumman",1,"point_R"], ["plane",2,"open"],
+ ["supercharged",1,"raise_L"], ["700",1,"raise_R"], ["Redeye",1,"point_L"], ["higher",1,"raise_L"],
+ ["eye",1,"present_R"], ["Demon",1,"point_R"], ["drag",1,"open"], ["170",1,"raise_R"],
+ ["made",1,"raise_L"], ["E85",1,"present_L"], ["Jailbreak",1,"point_L"], ["rules",1,"shrug"],
+ ["colors",1,"open"], ["twist",1,"hips"], ["ended",1,"shrug"], ["Six-Pack",1,"present_R"],
+ ["electric",1,"raise_L"], ["Daytona",1,"point_R"], ["Durango",1,"present_L"], ["710",1,"raise_R"],
+ ["Durango",2,"point_L"], ["three-row",1,"open"], ["V8",3,"raise_R"], ["learn",1,"tight"],
+ ["follow",1,"point_R",3.0]],
+"brows": [["SRT",1],["Hellcat",2],["supercharged",1],["Demon",2],["twist",1],["Durango",1]],
+"nods": [["fastest",1],["inches",1],["700",1],["strip",1],["want",1],["2023",1],["horsepower",3],["want",2]]
+}
