@@ -1,0 +1,16 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["gave",1,"present_R"], ["ultimate",1,"raise_L"], ["building",1,"hips"], ["Step",1,"raise_R"],
+ ["2001",1,"point_L"], ["4Runner",1,"present_R"], ["bulletproof",1,"raise_L"], ["four-wheel",1,"open"],
+ ["hammer",1,"raise_R"], ["cash",1,"shrug"], ["Land",1,"point_R"], ["Prado",1,"present_L"],
+ ["locker",1,"raise_L"], ["3-inch",1,"raise_R"], ["coilovers",1,"present_R"], ["control",1,"open"],
+ ["cry",1,"shrug"], ["33-inch",1,"raise_L"], ["4.88",1,"point_L"], ["V6",2,"present_R"],
+ ["armor",1,"hips"], ["sliders",1,"point_R"], ["bumper",1,"open"], ["winch",1,"raise_R"],
+ ["eventually",1,"shrug"], ["trip",1,"raise_L"], ["timing",1,"point_L"], ["pump",1,"present_L"],
+ ["ball",1,"point_R"], ["adventure",1,"open"], ["stock",1,"tight"], ["183",1,"raise_R"],
+ ["weak",1,"shrug"], ["never",1,"raise_L"], ["roof",1,"present_R"], ["spare",1,"present_L"],
+ ["compressor",1,"open"], ["12",2,"raise_R"], ["crawler",1,"point_L"], ["zero",1,"shrug"],
+ ["Follow",1,"point_R",3.0]],
+"brows": [["ultimate",1],["bulletproof",1],["armor",1],["weak",1],["zero",1]],
+"nods": [["this",1],["cash",1],["cry",1],["eventually",1],["planned",1],["running",1],["regrets",1]]
+}
