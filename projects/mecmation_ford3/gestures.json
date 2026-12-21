@@ -1,0 +1,15 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["F-Series",1,"point_L"], ["higher",1,"raise_R"],
+ ["tow",1,"open"], ["F-150",1,"point_R"], ["everyday",1,"present_L"], ["1975",1,"raise_L"],
+ ["F-250",1,"point_L"], ["Super",1,"raise_R"], ["Ranger",1,"present_R"], ["Maverick",1,"point_R"],
+ ["trims",1,"hips"], ["XL",1,"point_L"], ["STX",1,"present_L"], ["XLT",1,"raise_R"],
+ ["Lariat",1,"point_R"], ["King",1,"present_R"], ["Texas",1,"raise_L"], ["earth",1,"open"],
+ ["Platinum",1,"raise_R"], ["Tremor",1,"point_L"], ["Raptor",1,"present_L"], ["R",1,"point_R"],
+ ["5.2-liter",1,"raise_L"], ["FX4",1,"present_R"], ["package",1,"shrug"], ["EcoBoost",1,"point_L"],
+ ["PowerBoost",1,"point_R"], ["Lightning",1,"raise_R"], ["gone",1,"shrug"], ["generator",1,"open"],
+ ["F-Series",2,"present_L"], ["49",1,"raise_L"], ["F-150",3,"point_L"], ["PowerBoost",2,"raise_R"],
+ ["hybrid",2,"open"], ["learn",1,"tight"], ["follow",1,"point_R",3.0]],
+"brows": [["F-Series",1],["King",1],["R",1],["gone",1],["49",1]],
+"nods": [["life",1],["towing",1],["pick",1],["leather",1],["trails",1],["V8",1],["board",1],["row",1]]
+}
