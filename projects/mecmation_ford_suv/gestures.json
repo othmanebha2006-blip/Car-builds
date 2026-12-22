@@ -1,0 +1,15 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["small",1,"tight"], ["huge",1,"open"],
+ ["Bronco",1,"point_L"], ["Escape",1,"point_R"], ["commute",1,"present_L"], ["Explorer",1,"point_L"],
+ ["best-selling",1,"raise_R"], ["Expedition",1,"present_R"], ["Max",1,"raise_L"], ["cargo",1,"open"],
+ ["Bronco",2,"hips"], ["wild",1,"raise_R"], ["1966",1,"point_L"], ["died",1,"shrug"],
+ ["White",1,"present_L"], ["2021",1,"raise_L"], ["trims",1,"hips"], ["Big",1,"point_R"],
+ ["Outer",1,"present_R"], ["Badlands",1,"point_L"], ["Texas",1,"raise_R"], ["Carolina",1,"present_L"],
+ ["Dakota",1,"raise_L"], ["Wildtrak",1,"point_R"], ["Raptor",1,"raise_R"], ["desert",1,"open"],
+ ["ST",1,"point_L"], ["Performance",1,"raise_L"], ["Timberline",1,"present_R"], ["Edge",1,"point_R"],
+ ["gone",1,"shrug"], ["Mach-E",1,"raise_R"], ["borrowed",1,"present_L"], ["Bronco",6,"point_L"],
+ ["comfy",1,"open"], ["learn",1,"tight"], ["follow",1,"point_R",3.0]],
+"brows": [["huge",1],["best-selling",1],["wild",1],["died",1],["gone",1]],
+"nods": [["going",1],["history",1],["space",1],["places",1],["racer",1],["name",2],["coast",2]]
+}
