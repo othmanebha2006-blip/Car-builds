@@ -1,0 +1,15 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["Japanese",1,"point_L"], ["cluster",1,"open"],
+ ["six",1,"raise_R"], ["big",1,"present_L"], ["five",1,"raise_L"], ["merged",1,"tight"],
+ ["Impreza",1,"point_R"], ["Italian",1,"present_R"], ["bold",1,"raise_R"], ["Crosstrek",1,"point_L"],
+ ["cross",1,"present_L"], ["trek",1,"present_R"], ["Forester",1,"point_R"], ["Outback",1,"point_L"],
+ ["Australian",1,"open"], ["America",1,"raise_L"], ["Ascent",1,"present_R"], ["climb",1,"raise_R"],
+ ["Legacy",1,"point_L"], ["gone",1,"shrug"], ["fast",1,"hips"], ["WRX",1,"point_R"],
+ ["Rally",1,"raise_L"], ["STI",1,"point_L"], ["racing",1,"raise_R"], ["BRZ",1,"present_R"],
+ ["Zenith",1,"raise_L"], ["GR86",1,"point_R"], ["pistons",1,"open"], ["punch",1,"tight"],
+ ["Wilderness",1,"present_L"], ["Solterra",1,"point_L"], ["Latin",1,"raise_R"], ["Crosstrek",2,"point_R"],
+ ["toughest",1,"open"], ["learn",1,"tight"], ["follow",1,"point_R",3.0]],
+"brows": [["six",1],["bold",1],["gone",1],["fast",1],["punch",1]],
+"nods": [["logo",1],["feat",1],["forest",1],["SUV",1],["team",1],["boxer",3],["trim",2]]
+}
