@@ -1,0 +1,15 @@
+{"keep_voice": true, "shirt": [34, 34, 34],
+"gestures": [
+ ["Every",1,"present_R"], ["minute.",1,"raise_L"], ["two",1,"open"], ["Charles",1,"point_L"],
+ ["sold",1,"present_L"], ["Henry",1,"point_R"], ["built",1,"present_R"], ["ghost",1,"hips"],
+ ["quiet",1,"tight"], ["1907",1,"raise_R"], ["Silver",1,"point_L"], ["best",1,"raise_L"],
+ ["Phantom",1,"point_R"], ["expensive",1,"open"], ["1925",1,"raise_R"], ["Ghost",3,"present_L"],
+ ["Black",1,"point_L"], ["powerful",1,"raise_L"], ["Wraith",1,"point_R"], ["death",1,"shrug"],
+ ["Dawn",1,"present_R"], ["light",1,"raise_R"], ["gone",1,"shrug"], ["Cullinan",1,"point_L"],
+ ["diamond",1,"raise_L"], ["crown",1,"open"], ["Spectre",1,"point_R"], ["electric",1,"raise_R"],
+ ["haunts",1,"tight"], ["lady",1,"present_L"], ["Spirit",1,"raise_L"], ["backwards",1,"open"],
+ ["coach",1,"present_R"], ["Boat",1,"point_L"], ["28",1,"raise_R"], ["ever",1,"open"],
+ ["Cullinan",2,"point_R"], ["diamond",2,"present_L"], ["learn",1,"tight"], ["follow",1,"point_R",3.0]],
+"brows": [["ghost",1],["death",1],["diamond",1],["haunts",1],["28",1]],
+"nods": [["them",1],["world",1],["version",1],["night",1],["jewels",1],["doors",2],["version",2]]
+}
